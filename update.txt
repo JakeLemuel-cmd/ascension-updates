@@ -1,13 +1,15 @@
 ascension 1
-code 11
-name 0.11
+code 12
+name 0.12
 shell 1
-news New jingles for quests, level up, loot, healing and the title screen
-news The game now tells you when a new version is ready
-page 6bf2a0b6f6efa6d84b512cdfedf85fb6a5fc2971913cbbc8c8c783a303839c94 759 game/index.html
-list d21cc7ba25ce728fae6dcf65903104e936281e2dd6bcfe6bb2f4c888346d9630 14046 game/resources.json
+news Teleport button: go straight back to Eldermere from anywhere outside
+news Class Stone in Eldermere: change to another path of your own class
+news Day and night with a moon, stars, fireflies and flowers
+news New painted maps, and the camera turns to where you drag a skill
+page a4b344b5b149b9e94e3c6ecc21bcd8ee02669869a71e6bf0f46d2c8386836bc9 759 game/index.html
+list 962092c5353a19acc08e5e42fff0c013f8a0cdba51bf4497a60e38407c414041 14046 game/resources.json
 apk 8e0a941117b086bbdb5ff9bebcf3aadc28e80dad69acebfcc6f7105394138bbc 39447203 app/Ascension-of-the-Summoned.apk
-file 4d556e86d7dcb03becf04bc9293edd86bebe1c4c9ccb713e75607ea3808aa678 1381869 game/assets/index-DKUusfRa.js
+file 7d532cea35f5e2ebcc147cdfe943dffeffce23e337dc6c07b371a4bf687fc1f7 1407911 game/assets/index-Crx03tlQ.js
 file 76d048e1713b520209b78c8b8d96bc2398f609ed1158a1ee7816d4a347b29aae 1174080 game/assets/sylva-DbqFPz9O.bin
 file de17564e55828aa07fe2bd236e030dccae0b5033068e49efb3a21ae9aeb5b2e2 1048608 game/assets/mira-z451jL4z.bin
 file da1a89ff3f5dceb5dc0f66106adecf8aa795b7c88fe4395d65ddbae123616178 949440 game/assets/ilva-BgQQumMK.bin
@@ -127,10 +129,10 @@ file 3c53969ed39a9987342ed0eab4024cdb82fed869e22a2433fb92dd1ed48dbf15 66944 game
 file a6fdf1e99a9cecd06ee085c86a55345e194403c1360cfcfed7d710dca12476e9 60806 game/assets/roof-18nDCNJ5.webp
 file ca2a0e63866532571302968061e4721f8fe67bbca062491351c5b215fae7d8b6 59458 game/assets/wood-D3BOy2nK.webp
 file 0e4ee2f47833628f2707703fba704521119d8da9b3079ac1eea33c1b19d2fcdb 47376 game/assets/cobble-COZt8ggt.webp
+file 6c67476288bcbd71fd438fefedf7a390da5a466797f480b73bfac3cac3551a15 45436 game/assets/index-DftpNxZQ.css
 file 4215271faead5745ee85e37542bc481f440335a2bceaccab1938477786fabaf8 45132 game/assets/c_archer-BxFzElNE.webp
 file 9d2b2546889636c0f18acfde7b74d71fae3c40243b223a9c2c93619ae6379305 45126 game/assets/c_warrior-DiitLN_F.webp
 file 943a396bc5c35d31c507efab75e57a6d50a815d624273d9969aaef2f226aa119 44478 game/assets/c_mage-Cj_UiNF4.webp
-file 18d10126e66a2c22d5670d22942f2a98a1f957c707773cbd216aaac133d78402 44357 game/assets/index-CmsEjB5K.css
 file 9642aea0dcd8e2661d65e4e9be9e56c77b00f72dfb1da8b0864c7d4ccb909839 43190 game/assets/c_rogue-BSWEegxa.webp
 file 44ca52a2b955752e8974966903cf303cbb11157e00dbd947faf5f31511628955 41918 game/assets/c_mystic-BcEgtmLT.webp
 file bba3f61cd799ef44d97d5dc6440a0ed4eda5662823bfe30b204ab3780bb24ee9 41184 game/assets/dragon-DZUWLw0T.bin
