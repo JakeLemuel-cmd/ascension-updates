@@ -1,14 +1,15 @@
 ascension 1
-code 16
-name 0.16
+code 17
+name 0.17
 shell 1
-news Free camera: walk one way and look another
-news The view stays where you leave it, also in a fight
-news Choose Free look or Steer in Settings
-page 3b7d3bd84cbd29b6690891f5a9f11edd4b1b5235a82a9540f907179b4b304294 759 game/index.html
-list 670852b8e828f9c4a439a079a715205ddd452b6524a773f232b382b85540e044 14602 game/resources.json
+news New story: chapters 4 to 8, from Ironhold City to the Gate Beyond the World
+news Five new regions, new bosses and four endings
+news Chapter 4 now opens at level 15, and Mira tells you when you need more levels
+news The map shows the new regions, and characters without a portrait no longer show a broken picture
+page ca478402dc4db7ca4f7d7edbf8ce93f0456af18d21f37b1aeeb50aaa18f059d0 759 game/index.html
+list 27f04eaa352a822b4404e6ec982200be2dcd740e3552ce3904b0047547930348 14602 game/resources.json
 apk 8e0a941117b086bbdb5ff9bebcf3aadc28e80dad69acebfcc6f7105394138bbc 39447203 app/Ascension-of-the-Summoned.apk
-file 8ad71b71236e8b20f0bd37b75ad25939664dcbfdbfce50bc22c18ec05eb68b04 1476624 game/assets/index-CZ7AxXoo.js
+file e0ab76a6a2cdc2053e43046ed2c211ab3d83ef54dafe90e4ef6eb78004408ede 1646156 game/assets/index-CaSp-J7M.js
 file f09e50064a9d2d2939f852853680f91d8a99a62677ce71a497b22968be915135 1176552 game/assets/items-DJiLwP5D.webp
 file 76d048e1713b520209b78c8b8d96bc2398f609ed1158a1ee7816d4a347b29aae 1174080 game/assets/sylva-DbqFPz9O.bin
 file de17564e55828aa07fe2bd236e030dccae0b5033068e49efb3a21ae9aeb5b2e2 1048608 game/assets/mira-z451jL4z.bin
