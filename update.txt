@@ -1,15 +1,14 @@
 ascension 1
-code 15
-name 0.15
+code 16
+name 0.16
 shell 1
-news New anime look for every hero, villager and monster
-news Vharoth is a new, bigger dragon, in an arena of lava
-news A frozen blue Hollow Crypt and an overgrown Forgotten Temple
-news Animated skill effects, dust when you run and speed lines when you dodge
-page 01f574b64a1bf91ef3bbf20af74f0d8596e5b1b3f547ad5b96fc227a8eb99559 759 game/index.html
-list e253d381e7a1ac4a95d0aef6141914c925b39df60b7db4c4f8a40b9606fd3e30 14602 game/resources.json
+news Free camera: walk one way and look another
+news The view stays where you leave it, also in a fight
+news Choose Free look or Steer in Settings
+page 3b7d3bd84cbd29b6690891f5a9f11edd4b1b5235a82a9540f907179b4b304294 759 game/index.html
+list 670852b8e828f9c4a439a079a715205ddd452b6524a773f232b382b85540e044 14602 game/resources.json
 apk 8e0a941117b086bbdb5ff9bebcf3aadc28e80dad69acebfcc6f7105394138bbc 39447203 app/Ascension-of-the-Summoned.apk
-file db64a2f7386595fa34061920be7a82e09aac601314ea984248131a81185ad4f4 1476169 game/assets/index-DxOLLyLR.js
+file 8ad71b71236e8b20f0bd37b75ad25939664dcbfdbfce50bc22c18ec05eb68b04 1476624 game/assets/index-CZ7AxXoo.js
 file f09e50064a9d2d2939f852853680f91d8a99a62677ce71a497b22968be915135 1176552 game/assets/items-DJiLwP5D.webp
 file 76d048e1713b520209b78c8b8d96bc2398f609ed1158a1ee7816d4a347b29aae 1174080 game/assets/sylva-DbqFPz9O.bin
 file de17564e55828aa07fe2bd236e030dccae0b5033068e49efb3a21ae9aeb5b2e2 1048608 game/assets/mira-z451jL4z.bin
