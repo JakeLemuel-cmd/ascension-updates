@@ -1,19 +1,15 @@
 ascension 1
-code 19
-name 0.19
+code 20
+name 0.20
 shell 1
-news A real world map: open the map and choose World Map. Zoom, drag, and tap any place to see its picture, its level and how to get there
-news Discover towns: places are locked, unvisited or discovered. You can teleport to every place you have visited yourself, and only there
-news The town map has markers you can tap: shops, people, gates, dungeons, lamps and quest goals
-news The teleport window shows a picture of the place, what it is like and what you find there
-news Classes with four skills have a new diamond of buttons, and every skill shows its cooldown as a golden ring
-news Every advanced class now has its own skills: 64 new ones, with 4 to 6 skill buttons
-news Companions and summoned creatures have their own HP, can be hurt, need time to recover and can wear equipment
-news New settings with pages for skill layout, visuals, audio, gameplay and controls, behind a gear button
-page 6f829b85540a5091513a7194edf48389079dfb8d8f5bf9ad6507a9b86793e8c8 759 game/index.html
-list 86db2b3f7fb932778cc1025ec2e2f70dbf2a28712067b17906f3fffdf3000979 15173 game/resources.json
+news Monster journal: open the quest book and choose Monsters. Whoever you have met is shown in colour with their weakness; the others are grey shadows
+news Every place and dungeon lists its monsters and its boss
+news Tower of Trials: monsters grow stronger on every floor, and every fifth floor holds a treasure chest
+news Notices leave the screen after about one second
+page e2d9a866faa61adcaabd1d158d6f519403bfee70f699648e8b3fd516df2f5aee 759 game/index.html
+list 3cffd32e30f6e4414d73824de1edf901a23a0ffd5d8d3132a678aeded1fdc8b7 15212 game/resources.json
 apk 8e0a941117b086bbdb5ff9bebcf3aadc28e80dad69acebfcc6f7105394138bbc 39447203 app/Ascension-of-the-Summoned.apk
-file 222dfa35c5cef6733092b1cd79abd5dd87a9fb1b25bb2b90f4a05473ca732431 1725083 game/assets/index-CBzH97MF.js
+file 297c858543bd080b9149235702c7d9557bd0e9be1038009f10f423126751e8a6 1744244 game/assets/index--FoDTIIe.js
 file 440deb40a3fa2ca2f2754eb84722e869a78ca4c6bf06b1bedb3f4f2cb0c4ce61 1307116 game/assets/items-CrQ60OER.webp
 file 76d048e1713b520209b78c8b8d96bc2398f609ed1158a1ee7816d4a347b29aae 1174080 game/assets/sylva-DbqFPz9O.bin
 file de17564e55828aa07fe2bd236e030dccae0b5033068e49efb3a21ae9aeb5b2e2 1048608 game/assets/mira-z451jL4z.bin
@@ -37,6 +33,7 @@ file 346192401e7f7bdce87a2fd821215daf1fb2b30c38d8038ddf0c05697002405f 464640 gam
 file fae571cfccec5d40f83eaa7fac3d1b43775f2d062e3e6ac982631a42b384bc0c 463852 game/assets/rock_n-CBMxl97E.webp
 file 98c4808a033b46a8f79494f95136d8f2761cd12ece8ab99adecbfd38c45e6969 441223 game/assets/tyrant-_wjicSXX.bin
 file 0bf85dfbcf9746d02f217497220bee676a8de475379ea0587951f9d55ace8f75 436407 game/assets/boss-DzjHjaFo.mp3
+file 1d434d7a655bafe46a61fa79424b5e71c346b7b1a855d1488c6ce74d058e2576 411114 game/assets/beasts-5q8Q7wpu.webp
 file f932e013380b78f963e4a0853688307a7e4c628004f981bc800ca283c9086b42 408768 game/assets/wenna-DUSXkNs3.bin
 file 8443d39bb364d4b72fa7f4c05040e5dcdecf8f8b6698915a49bc0f79b7b9d784 405440 game/assets/world-CTD7yT5s.webp
 file 634dab600d0657953402c74f4dd237f7a8aeb4cc84371584ea951ca54e1b4b4e 395306 game/assets/forest_king-CCl-xPjj.bin
@@ -135,9 +132,9 @@ file 0885ff78712c8a5a6435bfc057291ce3dec345b3a749cd31c86faaf525345340 79936 game
 file 1ba084efe3398e13f3025c292153a6aa8fcc848bff2cf057ab32d4079181bbf7 78554 game/assets/shadow-DK8elOFz.webp
 file c24ba203f99939eddcf6012e37a56b3dfa55a3fddf2ed3fbdb6e90b957b56925 78266 game/assets/slam-DFT0UHUJ.webp
 file c8b1431011fb1cbab98c55ec13fc6d45ed83b450963af268bf203ea4fb956920 72712 game/assets/plaster-Bwrqe4iF.webp
+file ef9faa2bc890003c058e3fb7df9458fef96958628594eaa906cc16ff18df7fc2 68077 game/assets/index-C0ioAYve.css
 file b271b03ec9050ca07ca9401b0247cae68be8ea0937bea8e032db0ed904e7b9fa 66574 game/assets/roof-qFYMsl6I.webp
 file 64f07ee3b9b067c0a4053ae700af829c13e491b987f4902a05b62b2e66a66207 65226 game/assets/wood-BzM5oiGc.webp
-file 2ba6443c73813e1e2bf58e79f354b36ed361da65d48995192b18e4ec992f9a77 64326 game/assets/index-BQ7LRVXl.css
 file d87b6a75c587e9f5ff3f9f4f74a94c03bd11e60b33f70edfe424da926b9d4067 56966 game/assets/fire-s2LcXnv8.webp
 file 13a109f827e147f01b8a67a510c5f0e4202a8d35ce03893491f75ce7e8f8a520 55986 game/assets/light-ZiF_h-q1.webp
 file 23e444cef52ff83ffe21f97728529b387ee3ae4fb4837f092463674429bfe680 53144 game/assets/cobble-C4CZTXg1.webp
