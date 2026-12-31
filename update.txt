@@ -1,15 +1,13 @@
 ascension 1
-code 20
-name 0.20
+code 21
+name 0.21
 shell 1
-news Monster journal: open the quest book and choose Monsters. Whoever you have met is shown in colour with their weakness; the others are grey shadows
-news Every place and dungeon lists its monsters and its boss
-news Tower of Trials: monsters grow stronger on every floor, and every fifth floor holds a treasure chest
-news Notices leave the screen after about one second
-page e2d9a866faa61adcaabd1d158d6f519403bfee70f699648e8b3fd516df2f5aee 759 game/index.html
-list 3cffd32e30f6e4414d73824de1edf901a23a0ffd5d8d3132a678aeded1fdc8b7 15212 game/resources.json
+news Chapter 6: after you rescue Teodor he is now there to finish his quest, and the outpost gate opens. Saves that were stuck here can go on
+news Chapter 6: the ice wall now also breaks when you win the siege without the alliance
+page 15759d7355a289d7e17cc7d74205b94701289bce7fecf654ff5c443bbc6552dc 759 game/index.html
+list 97cd10ac3e5020ffae6171cf39858d5f3c46811fa03f6e6e77ea67ce937d3274 15212 game/resources.json
 apk 8e0a941117b086bbdb5ff9bebcf3aadc28e80dad69acebfcc6f7105394138bbc 39447203 app/Ascension-of-the-Summoned.apk
-file 297c858543bd080b9149235702c7d9557bd0e9be1038009f10f423126751e8a6 1744244 game/assets/index--FoDTIIe.js
+file 93414dbd6621965515294e5d190539fba30c46c634e1791d0e2d70907f99fdbe 1744170 game/assets/index-CcEPToNH.js
 file 440deb40a3fa2ca2f2754eb84722e869a78ca4c6bf06b1bedb3f4f2cb0c4ce61 1307116 game/assets/items-CrQ60OER.webp
 file 76d048e1713b520209b78c8b8d96bc2398f609ed1158a1ee7816d4a347b29aae 1174080 game/assets/sylva-DbqFPz9O.bin
 file de17564e55828aa07fe2bd236e030dccae0b5033068e49efb3a21ae9aeb5b2e2 1048608 game/assets/mira-z451jL4z.bin
